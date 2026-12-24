@@ -61,7 +61,7 @@
   "agent_servers": {
     "claude-acp": {
       "default_config_options": {
-        "effort": "medium",
+        "effort": "low",
         "fast": false,
         "mode": "auto"
       },
