@@ -9,6 +9,8 @@
   {
     "bindings": {
       "ctrl-shift-f": null,
+      "ctrl-alt-j": null,
+      "ctrl-alt-h": "multi_workspace::ToggleWorkspaceSidebar",
       "ctrl-w ctrl-h": "workspace::ToggleLeftDock",
       "ctrl-w ctrl-l": "workspace::ToggleRightDock"
     }
